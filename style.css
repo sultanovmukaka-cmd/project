@@ -1,0 +1,286 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Irish+Grover&family=Nosifer&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: sans-serif;
+    list-style: none;
+    text-decoration: none;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+ul{
+    display: flex;
+}
+
+header{
+    
+}
+
+.container{
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+a{
+    color: black;
+}
+
+ul{
+    margin-left: 50px;
+    gap: 10px;
+}
+
+nav button{
+    border-radius: 6px;
+    color: white;
+    padding: 12px 24px;
+    background: black;
+    margin-left: 1200px;
+}
+
+
+.showcase{
+    display: flex;
+    gap: 574px;
+    margin-top: 91px;
+    font-size: 56px;
+    font-weight: 700;
+}
+
+
+
+.right{
+    position: relative;
+}
+
+.img-2{
+    position: absolute;
+    bottom: 120px;
+    left: 250px;
+}
+
+
+.left button{
+    padding: 20px 40px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700px;
+    border: none;
+    transition: 0.4s;
+}
+
+.left button:hover{
+    background-color: #1AAB7B;
+    color: white;
+    font-size: 18px;
+    font-weight: 740;
+}
+
+.left p{
+    transition: 0.4s;
+}
+
+.left p:hover{
+    font-weight: 740;
+    font-size: 58px;
+}
+
+ul li{
+    transition: 0.4s;
+}
+
+ul li:hover{
+    font-weight: 750;
+    font-style: 20px;
+}
+
+.Num{
+    border: none;
+    transition: 0.4s;
+}
+
+.Num:hover{
+    background-color: #1AAB7B;
+}
+
+.otajon{
+    display: flex;
+    color: black;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+
+.bola{
+    border-radius: 6px;
+    border: 0.5px solid #F2F4F6;
+    padding: 30px 40px;
+    transition: 0.4s;
+}
+
+.bola:hover{
+    color: white;
+    background-color: #1AAB7B;
+}
+
+
+.pilar{
+    padding-top: 20px;
+    padding-bottom: 50px;
+    font-family: Plus Jakarta Sans;
+    font-size: 18px;
+
+}
+
+.title{
+    font-size: Plus Jakarta Sans;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.mala{
+    transition: 0.4s;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.mala:hover{
+    color: white;
+    text-decoration: underline;
+}
+
+.pipi{
+    padding-top: 50px;
+    padding-bottom: 40px;
+    margin: 0 auto;
+    text-align: center;
+    font-weight: 600;
+    font-style: 36px;
+    font-family: Plus Jakarta Sans;
+}
+
+.input{
+    position: relative;
+    width: 1216px;
+    height: 515px;
+    margin: 0 auto;
+    background-image: url(./pics/image\ 1.png);
+    border-radius: 10px;
+}
+
+.inin{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 565px;
+    height: 434px;
+    margin: 0 auto;
+    position: absolute;
+    top: 40px;
+    left: 325px;
+
+    background: rgba(0, 0, 0, 0.5); 
+    border-radius: 8px;
+}
+
+input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.6);
+    color: #fff;
+    padding: 10px 0;
+    font-size: 18px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-bottom: 2px solid #2196f3;
+}
+
+#center{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.inlar{
+    max-width: 50%;
+    width: 100%;
+    margin: 0 auto;
+    width: ;
+}
+
+.six-seven{
+    width: 220px;
+    height: 60px;
+    margin: 30px auto 0;
+    border: none;
+    border-radius: 6px;
+    background: #1AAB7B;
+    color: white;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.six-seven:hover{
+    width: 230px;
+    height: 60px;
+}
+
+.ppp{
+    font-weight: 700;
+    font-size: 36px;
+    font-family: Plus Jakarta Sans;
+    text-align: center;
+    margin-top: 82px;
+    margin-bottom: 157px;
+    transition: 0.4s;
+}
+
+.ppp:hover{
+    font-weight: 850;
+    font-style: 39px;
+}
+
+.footer{
+    background:#111;
+    margin-top:80px;
+    padding:40px 0;
+}
+
+.footer-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#fff;
+    font-size:36px;
+    font-weight:700;
+}
+
+.socials{
+    display:flex;
+    gap:25px;
+}
+
+.socials a{
+    color:#fff;
+    font-size:22px;
+    transition:.3s;
+}
+
+.socials a:hover{
+    color:#1AAB7B;
+}
